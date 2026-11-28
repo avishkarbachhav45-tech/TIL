@@ -1578,3 +1578,8 @@ small things I learn about programming.
 
 ## Day 315
 - Learned how Linux I/O Scheduling manages disk requests to improve storage performance and responsiveness.
+
+#
+
+## Day 316
+- Learned how Linux NUMA manages CPU and memory placement to improve performance on multi-processor systems.
