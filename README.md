@@ -1588,3 +1588,8 @@ small things I learn about programming.
 
 ## Day 317
 - Learned how Linux Device Files represent hardware devices and enable interaction through file operations.
+
+#
+
+## Day 318
+- Learned how Linux udev manages device events and dynamically handles device nodes and hardware connections.
