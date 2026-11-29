@@ -1583,3 +1583,8 @@ small things I learn about programming.
 
 ## Day 316
 - Learned how Linux NUMA manages CPU and memory placement to improve performance on multi-processor systems.
+
+#
+
+## Day 317
+- Learned how Linux Device Files represent hardware devices and enable interaction through file operations.
