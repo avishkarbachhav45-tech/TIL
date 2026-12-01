@@ -1593,3 +1593,8 @@ small things I learn about programming.
 
 ## Day 318
 - Learned how Linux udev manages device events and dynamically handles device nodes and hardware connections.
+
+#
+
+## Day 319
+- Learned how Linux filesystem mounts connect storage filesystems to directories and manage their accessibility.
