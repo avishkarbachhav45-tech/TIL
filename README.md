@@ -1598,3 +1598,8 @@ small things I learn about programming.
 
 ## Day 319
 - Learned how Linux filesystem mounts connect storage filesystems to directories and manage their accessibility.
+
+#
+
+## Day 320
+- Learned how Linux Filesystem Journaling helps maintain filesystem consistency and recover from unexpected crashes.
