@@ -1603,3 +1603,8 @@ small things I learn about programming.
 
 ## Day 320
 - Learned how Linux Filesystem Journaling helps maintain filesystem consistency and recover from unexpected crashes.
+
+#
+
+## Day 321
+- Learned how Linux File Descriptors identify and manage open files and I/O resources.
