@@ -1608,3 +1608,8 @@ small things I learn about programming.
 
 ## Day 321
 - Learned how Linux File Descriptors identify and manage open files and I/O resources.
+
+#
+
+## Day 322
+- Learned how Linux File Locks coordinate access to files between multiple processes.
