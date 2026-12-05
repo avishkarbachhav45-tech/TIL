@@ -1613,3 +1613,8 @@ small things I learn about programming.
 
 ## Day 322
 - Learned how Linux File Locks coordinate access to files between multiple processes.
+
+#
+
+## Day 323
+- Learned how Linux Extended Attributes store additional metadata for files and directories.
