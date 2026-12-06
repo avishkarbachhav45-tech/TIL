@@ -1618,3 +1618,8 @@ small things I learn about programming.
 
 ## Day 323
 - Learned how Linux Extended Attributes store additional metadata for files and directories.
+
+#
+
+## Day 324
+- Learned how Linux Capabilities provide fine-grained control over privileged operations without requiring full root access.
