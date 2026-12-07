@@ -1623,3 +1623,8 @@ small things I learn about programming.
 
 ## Day 324
 - Learned how Linux Capabilities provide fine-grained control over privileged operations without requiring full root access.
+
+#
+
+## Day 325
+- Learned how Linux Seccomp restricts system calls to improve process and container security.
