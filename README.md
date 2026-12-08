@@ -1628,3 +1628,8 @@ small things I learn about programming.
 
 ## Day 325
 - Learned how Linux Seccomp restricts system calls to improve process and container security.
+
+#
+
+## Day 326
+- Learned how Linux AppArmor uses security profiles to restrict application access and improve system security.
