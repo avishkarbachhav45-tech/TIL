@@ -1633,3 +1633,8 @@ small things I learn about programming.
 
 ## Day 326
 - Learned how Linux AppArmor uses security profiles to restrict application access and improve system security.
+
+#
+
+## Day 327
+- Learned how Linux SELinux enforces security policies to control access to system resources.
