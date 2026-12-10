@@ -1638,3 +1638,8 @@ small things I learn about programming.
 
 ## Day 327
 - Learned how Linux SELinux enforces security policies to control access to system resources.
+
+#
+
+## Day 328
+- Learned how Linux Audit Framework monitors system activities and records security-related events.
