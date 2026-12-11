@@ -1643,3 +1643,8 @@ small things I learn about programming.
 
 ## Day 328
 - Learned how Linux Audit Framework monitors system activities and records security-related events.
+
+#
+
+## Day 329
+- Learned how Linux PAM provides centralized and configurable authentication for system applications.
