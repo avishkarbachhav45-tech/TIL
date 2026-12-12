@@ -1653,3 +1653,8 @@ small things I learn about programming.
 
 ## Day 330
 - Learned how Linux eBPF enables programmable networking, security monitoring, and kernel-level observability.
+
+#
+
+## Day 331
+- Learned how Linux Kernel Tracepoints help monitor kernel events and analyze system performance.
