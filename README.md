@@ -1648,3 +1648,8 @@ small things I learn about programming.
 
 ## Day 329
 - Learned how Linux PAM provides centralized and configurable authentication for system applications.
+
+#
+
+## Day 330
+- Learned how Linux eBPF enables programmable networking, security monitoring, and kernel-level observability.
