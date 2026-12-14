@@ -1658,3 +1658,8 @@ small things I learn about programming.
 
 ## Day 331
 - Learned how Linux Kernel Tracepoints help monitor kernel events and analyze system performance.
+
+#
+
+## Day 332
+- Learned how Linux Kernel Live Patching applies selected kernel updates without requiring a system reboot.
