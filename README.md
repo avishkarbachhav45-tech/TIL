@@ -1663,3 +1663,8 @@ small things I learn about programming.
 
 ## Day 332
 - Learned how Linux Kernel Live Patching applies selected kernel updates without requiring a system reboot.
+
+#
+
+## Day 333
+- Learned how Linux Kernel Module Signing verifies module authenticity and protects the kernel from unauthorized code.
