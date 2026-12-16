@@ -1668,3 +1668,8 @@ small things I learn about programming.
 
 ## Day 333
 - Learned how Linux Kernel Module Signing verifies module authenticity and protects the kernel from unauthorized code.
+
+#
+
+## Day 334
+- Learned how Linux Kernel Namespaces isolate processes and system resources to support containerization.
