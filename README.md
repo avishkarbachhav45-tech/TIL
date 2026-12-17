@@ -1673,3 +1673,8 @@ small things I learn about programming.
 
 ## Day 334
 - Learned how Linux Kernel Namespaces isolate processes and system resources to support containerization.
+
+#
+
+## Day 335
+- Learned how Linux Kernel RCU enables efficient synchronization for read-heavy concurrent workloads.
