@@ -1678,3 +1678,8 @@ small things I learn about programming.
 
 ## Day 335
 - Learned how Linux Kernel RCU enables efficient synchronization for read-heavy concurrent workloads.
+
+#
+
+## Day 336
+- Learned how Linux Kernel Workqueues execute deferred tasks asynchronously using worker threads.
