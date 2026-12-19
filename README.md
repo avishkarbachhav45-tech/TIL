@@ -1683,3 +1683,8 @@ small things I learn about programming.
 
 ## Day 336
 - Learned how Linux Kernel Workqueues execute deferred tasks asynchronously using worker threads.
+
+#
+
+## Day 337
+- Learned how Linux Kernel Softirqs and Tasklets handle deferred work outside hardware interrupt context.
