@@ -1688,3 +1688,8 @@ small things I learn about programming.
 
 ## Day 337
 - Learned how Linux Kernel Softirqs and Tasklets handle deferred work outside hardware interrupt context.
+
+#
+
+## Day 338
+- Learned BGP, its role in internet routing, Autonomous Systems, and path selection.
