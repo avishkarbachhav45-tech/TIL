@@ -1698,3 +1698,8 @@ small things I learn about programming.
 
 ## Day 339
 - Learned Anycast Routing, how traffic reaches the nearest server, and its benefits.
+
+#
+
+## Day 340
+- Learned Network Address Translation (NAT), its working, purpose, and common types.
