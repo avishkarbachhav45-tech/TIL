@@ -1693,3 +1693,8 @@ small things I learn about programming.
 
 ## Day 338
 - Learned BGP, its role in internet routing, Autonomous Systems, and path selection.
+
+#
+
+## Day 339
+- Learned Anycast Routing, how traffic reaches the nearest server, and its benefits.
