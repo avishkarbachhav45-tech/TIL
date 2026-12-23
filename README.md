@@ -1703,3 +1703,8 @@ small things I learn about programming.
 
 ## Day 340
 - Learned Network Address Translation (NAT), its working, purpose, and common types.
+
+#
+
+## Day 341
+- Learned VLANs, logical network segmentation, broadcast domains, and 802.1Q tagging.
