@@ -1713,3 +1713,8 @@ small things I learn about programming.
 
 ## Day 342
 - Learned ARP, how IPv4 addresses are mapped to MAC addresses, and how ARP caching works.
+
+#
+
+## Day 343
+- Learned DHCP, automatic IP assignment, the DORA process, and its UDP ports.
