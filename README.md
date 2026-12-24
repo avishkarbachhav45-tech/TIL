@@ -1708,3 +1708,8 @@ small things I learn about programming.
 
 ## Day 341
 - Learned VLANs, logical network segmentation, broadcast domains, and 802.1Q tagging.
+
+#
+
+## Day 342
+- Learned ARP, how IPv4 addresses are mapped to MAC addresses, and how ARP caching works.
