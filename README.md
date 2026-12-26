@@ -1718,3 +1718,8 @@ small things I learn about programming.
 
 ## Day 343
 - Learned DHCP, automatic IP assignment, the DORA process, and its UDP ports.
+
+#
+
+## Day 344
+- Learned SNMP, its manager-agent architecture, MIB, and default UDP ports.
