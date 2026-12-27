@@ -1723,3 +1723,8 @@ small things I learn about programming.
 
 ## Day 344
 - Learned SNMP, its manager-agent architecture, MIB, and default UDP ports.
+
+#
+
+## Day 345
+- Learned NTP, clock synchronization, stratum levels, and its default UDP port.
