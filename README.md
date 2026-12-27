@@ -1728,3 +1728,8 @@ small things I learn about programming.
 
 ## Day 345
 - Learned NTP, clock synchronization, stratum levels, and its default UDP port.
+
+#
+
+## Day 346
+- Learned MPLS, label-based packet forwarding, Label Switching Routers, and its network applications.
