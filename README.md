@@ -1733,3 +1733,8 @@ small things I learn about programming.
 
 ## Day 346
 - Learned MPLS, label-based packet forwarding, Label Switching Routers, and its network applications.
+
+#
+
+## Day 347
+- Learned Database Partitioning, its strategies, and how it improves database scalability.
