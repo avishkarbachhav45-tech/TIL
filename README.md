@@ -1738,3 +1738,8 @@ small things I learn about programming.
 
 ## Day 347
 - Learned Database Partitioning, its strategies, and how it improves database scalability.
+
+#
+
+## Day 348
+- Learned SharedArrayBuffer, shared memory between workers, and atomic operations.
