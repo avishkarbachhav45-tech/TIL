@@ -1743,3 +1743,8 @@ small things I learn about programming.
 
 ## Day 348
 - Learned SharedArrayBuffer, shared memory between workers, and atomic operations.
+
+#
+
+## Day 349
+- Learned database connection pooling strategies, pool sizing, and connection lifecycle management.
