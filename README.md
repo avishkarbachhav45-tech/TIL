@@ -1748,3 +1748,8 @@ small things I learn about programming.
 
 ## Day 349
 - Learned database connection pooling strategies, pool sizing, and connection lifecycle management.
+
+#
+
+## Day 350
+- Learned WebAssembly, its execution model, language support, and integration with JavaScript.
